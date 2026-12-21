@@ -8,7 +8,7 @@ export type Link = { label: string; href: string; download?: boolean };
 const resume = "/Negin_Noorinasab_Resume.pdf"; // file in the /public folder
 /** Public version of the co-op presentation. Set to null to hide its link. */
 const presentation: string | null = "/Negin_Noorinasab_Coop_Presentation.pdf";
-const email = "noorinas@sheridancollege.ca";
+const email = "neginnoorin4@gmail.com";
 const github = "https://github.com/Negnoo8080";
 const linkedin = "https://www.linkedin.com/in/negin-noorinasab/";
 
