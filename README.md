@@ -2,7 +2,7 @@
 
 👉 **[negin-noorinasab.vercel.app](https://negin-noorinasab.vercel.app)**
 
-Hi, I'm Negin. This is my personal website. Scroll down and it tells my story: where I started, where I work now, what I've built and what I'm learning.
+This is my personal website. Scroll down and it tells my story: where I started, where I work now, what I've built and what I'm learning.
 
 I vibe coded it. I had the idea, the look and the story in my head, and I built it by describing what I wanted to an AI coding agent, trying things, and changing them until it felt right. I picked the purple and gold colours, the glowing lines that move as you scroll, and the portrait that turns to look at you.
 
