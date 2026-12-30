@@ -1,37 +1,24 @@
-# Negin Noorinasab · Portfolio
+# My portfolio ✨
 
-**Live site: [negin-noorinasab.vercel.app](https://negin-noorinasab.vercel.app)**
+👉 **[negin-noorinasab.vercel.app](https://negin-noorinasab.vercel.app)**
 
-My personal portfolio: one page that tells the story as you scroll, from my background to my experience, projects and skills.
+Hi, I'm Negin. This is my personal website. Scroll down and it tells my story: where I started, where I work now, what I've built and what I'm learning.
 
-## What it does
+I vibe coded it. I had the idea, the look and the story in my head, and I built it by describing what I wanted to an AI coding agent, trying things, and changing them until it felt right. I picked the purple and gold colours, the glowing lines that move as you scroll, and the portrait that turns to look at you.
 
-- **Scroll story:** each section has its own pinned scene, drawn live with WebGL2 light fibres that change shape as you scroll.
-- **Head turn:** the portrait turns from a three-quarter view to face the visitor. The in-between frames are drawn on a canvas according to the scroll position.
-- **Fast and static:** it builds to plain HTML, CSS and JavaScript, with no server, database or tracking.
-- **Accessible:** it works with the keyboard and screen readers, respects reduced-motion settings, and still works without WebGL or JavaScript.
-- **Easy to edit:** all the text lives in one file, `src/content.ts`.
+## What I used
 
-## Built with
+Next.js, React, TypeScript, Tailwind CSS and WebGL, hosted on Vercel.
 
-Next.js (App Router, static export) · React · TypeScript · Tailwind CSS · WebGL2 · Vercel
-
-## Run it locally
+## Try it on your computer
 
 ```bash
 npm install
 npm run dev
 ```
 
-`npm run build` writes the finished site to `out/`. Each push to `main` deploys to Vercel.
+All the text on the site is in one file, `src/content.ts`, so updating it is easy.
 
-## Project layout
+## Please note
 
-- `src/content.ts`: all the words on the page
-- `src/components/`: the sections (Hero, About, Experience, AI & Automation, Projects, Skills, Contact)
-- `src/fibres/`: the WebGL fibre engine, shaders and scroll keyframes
-- `public/`: résumé, co-op presentation and portrait frames
-
-## Usage
-
-© 2026 Negin Noorinasab. You can read the code and learn from it. The personal content (my name, text, portrait, résumé and presentation) is not licensed for reuse, so please don't copy it to make another site. The Geist fonts are under their own license in `src/fonts/LICENSE.txt`.
+You're welcome to look around the code. My name, photos, résumé and words are mine, so please don't reuse them for your own site.
