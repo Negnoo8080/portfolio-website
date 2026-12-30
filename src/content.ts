@@ -180,6 +180,7 @@ export const dashboard = {
     title: "Education and certificates",
     items: [
       { name: "Computer Systems Technology", by: "Software Development and Network Engineering, Sheridan College", when: "Dec 2028" },
+      { name: "AI Fluency: Framework and Foundations", by: "Anthropic certificate (Claude Academy)", when: "Dec 2026" },
       { name: "Google Cloud Computing Foundations", by: "Google Cloud certificate", when: "Dec 2026" },
       { name: "Introduction to Generative AI", by: "Google Cloud certificate", when: "Nov 2026" },
       { name: "Google Associate Cloud Engineer", by: "Google Cloud certification", when: "In progress" },
