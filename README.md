@@ -16,7 +16,16 @@ My personal portfolio: one page that tells the story as you scroll, from my back
 
 Next.js (App Router, static export) · React · TypeScript · Tailwind CSS · WebGL2 · Vercel
 
-**How it was made:** this site is fully vibe-coded: Claude Code wrote all of the code. I led the project: I chose the design and the scroll story, wrote and approved all the content, gave feedback on each version and decided what was published. I share it as an example of directing an AI coding agent to a finished, live product.
+## How it was made: AI-built, human-directed
+
+This site is fully vibe-coded: **Claude Code wrote all of the code.** My part was directing the AI, which is the skill this project shows:
+
+- **Clear briefs:** I described the goal, audience, look and rules up front, using a reference template, a purple and gold theme and strict content rules (no invented facts, no phone number, static and private).
+- **Section-by-section direction:** I reviewed every page and steered it through many rounds of feedback, from the scroll scenes to the wording of each section.
+- **Content and judgment:** I wrote and approved every word about my experience, chose what to keep private, and decided what got published.
+- **AI tools end to end:** Claude Code for the code, testing and deployment, plus AI image tools for my 3D portrait.
+
+The result: from first idea to a live, tested and accessible site in about three days. That kind of speed comes from knowing how to brief, check and guide AI tools well.
 
 ## Run it locally
 
